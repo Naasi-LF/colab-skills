@@ -2,9 +2,25 @@
 
 在一台电脑上运行一次脚本，就能把同一份 [Colab Skill](skills/colab/SKILL.md) 安装到 Antigravity、Claude Code 和 Codex。它让助手知道如何用 Google Colab CLI 管理 GPU 会话、执行 Python、传输文件和保存训练结果。
 
-## 换电脑时怎么装
+## 一行安装
 
-从 [最新版本](https://github.com/Naasi-LF/colab-skills/releases/latest) 下载对应的单文件脚本，在文件所在目录打开终端。私有仓库需要登录有权访问的 GitHub 账号才能下载。也可以通过 U 盘拷贝脚本，安装过程完全离线，无需 Git、Python 或管理员权限。
+按操作系统选一条命令运行即可，无需登录 GitHub。这些命令会下载并执行 [v1.0.0 的安装脚本](https://github.com/Naasi-LF/colab-skills/releases/tag/v1.0.0)。想先查看脚本内容时，可以使用下方的离线安装方式。
+
+**macOS / Linux**
+
+```sh
+curl -fsSL https://github.com/Naasi-LF/colab-skills/releases/download/v1.0.0/install.sh | sh
+```
+
+**Windows PowerShell**
+
+```powershell
+powershell -NoProfile -Command "iex (New-Object Net.WebClient).DownloadString('https://github.com/Naasi-LF/colab-skills/releases/download/v1.0.0/install.ps1')"
+```
+
+## 离线安装
+
+从 [最新版本](https://github.com/Naasi-LF/colab-skills/releases/latest) 下载对应的单文件脚本，也可以通过 U 盘拷贝脚本。在文件所在目录打开终端，执行下面的命令。安装无需 Git、Python 或管理员权限。
 
 **macOS / Linux** 下载 `install.sh` 后运行
 
